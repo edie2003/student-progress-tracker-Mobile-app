@@ -1,0 +1,51 @@
+<svg width="1600" height="520" viewBox="0 0 1600 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="brandBlue" x1="70" y1="80" x2="430" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="0.45" stop-color="#1D4ED8"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="brandGold" x1="143" y1="120" x2="420" y2="370" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDE68A"/>
+      <stop offset="0.5" stop-color="#FBBF24"/>
+      <stop offset="1" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="brandGray" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#E2E8F0"/>
+      <stop offset="1" stop-color="#CBD5E1"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(40,30)">
+    <rect x="0" y="0" width="420" height="420" rx="96" fill="url(#brandBlue)"/>
+    <rect x="48" y="68" width="324" height="264" rx="42" fill="white" fill-opacity="0.08" stroke="white" stroke-opacity="0.2"/>
+
+    <path d="M94 275V170C94 152.327 108.327 138 126 138H170C187.673 138 202 152.327 202 170V275H94Z" fill="#E0F2FE" fill-opacity="0.9"/>
+    <path d="M326 275V170C326 152.327 311.673 138 294 138H250C232.327 138 218 152.327 218 170V275H326Z" fill="#DCFCE7" fill-opacity="0.9"/>
+
+    <path d="M118 169H204C220.569 169 234 182.431 234 199V280H118V169Z" fill="white" fill-opacity="0.92"/>
+    <path d="M302 169H216C199.431 169 186 182.431 186 199V280H302V169Z" fill="white" fill-opacity="0.92"/>
+
+    <circle cx="148" cy="188" r="26" fill="url(#brandGold)"/>
+    <circle cx="272" cy="188" r="26" fill="url(#brandGold)"/>
+
+    <path d="M106 154L148 120L190 154" stroke="#F8FAFC" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M230 154L272 120L314 154" stroke="#F8FAFC" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <path d="M116 312C146.569 287.661 173.839 275.492 197.812 275.492C225.015 275.492 248.606 286.59 268.584 308.787C286.116 329.149 301.282 339.326 314.083 339.326C325.906 339.326 335.984 334.81 344.318 325.779V350H116V312Z" fill="#0F172A" fill-opacity="0.18"/>
+
+    <path d="M252 252L286 223L320 252" stroke="white" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M286 223V188" stroke="white" stroke-width="12" stroke-linecap="round"/>
+    <rect x="274" y="188" width="8" height="50" rx="4" fill="white"/>
+    <rect x="294" y="203" width="8" height="35" rx="4" fill="white"/>
+    <rect x="314" y="197" width="8" height="41" rx="4" fill="white"/>
+  </g>
+
+  <g transform="translate(520,110)">
+    <text x="0" y="120" font-family="Segoe UI, Arial, sans-serif" font-size="88" font-weight="800" letter-spacing="-2" fill="#0F172A">Student</text>
+    <text x="0" y="220" font-family="Segoe UI, Arial, sans-serif" font-size="88" font-weight="800" letter-spacing="-2" fill="#1D4ED8">Progress</text>
+    <text x="2" y="286" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="12" fill="#475569">TRACKER</text>
+    <rect x="0" y="325" width="390" height="10" rx="5" fill="url(#brandBlue)"/>
+    <text x="0" y="392" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="600" fill="#64748B" letter-spacing="2">ACADEMIC PERFORMANCE MANAGEMENT</text>
+  </g>
+</svg>

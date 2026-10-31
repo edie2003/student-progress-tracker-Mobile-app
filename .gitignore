@@ -1,0 +1,27 @@
+# Credentials and local configuration
+**/.env
+**/.env.*
+!**/.env.example
+/config/email.php
+
+# Local data and runtime files
+/logs/
+/migrations/logs/
+/uploads/
+/student_progress_tracker*.sql
+
+# Dependencies and generated output
+/node_modules/
+/mobile/.expo/
+/mobile/dist/
+/mobile/android/
+/mobile/tsconfig.json.*
+
+# Downloaded course material
+**/*FreeCoursesOnline.Me*
+**/*Code With Mosh*
+
+# Preserve metadata from the former mobile-only repository without nesting it
+/mobile/.git-local-preserved/
+/mobile/.git-backup/
+/.vscode/

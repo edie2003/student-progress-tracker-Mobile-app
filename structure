@@ -1,0 +1,249 @@
+STUDENT PROGRESS TRACKER — ANNOTATED PROJECT STRUCTURE
+=====================================================
+
+This map documents the active application source and the locations of its
+database, CRUD/API, and shared helper code. Generated dependencies, runtime
+uploads/logs, and unrelated training-material folders are intentionally not
+expanded here.
+
+student-progress-tracker/
+|
+|-- .vscode/                                   Editor/workspace configuration
+|-- .htaccess                                  Apache access/configuration rules
+|-- index.php                                  Root entry/redirect page
+|-- gen_hashes.php                             Demo hash script; contains test
+|                                              credentials; not for production
+|
+|-- api/                                      Shared backend endpoints
+|   |-- apis.php                              Main JSON API router:
+|   |                                         auth, dashboards, CRUD, grades,
+|   |                                         attendance, QR, reports, etc.
+|   `-- activity_logs.php                     Read/search activity-log endpoints
+|
+|-- config/                                   Backend configuration and helpers
+|   |-- config.php                            App settings, JWT/CORS, paths
+|   |-- database.php                          PDO connection to MariaDB/MySQL
+|   |-- email.php                             Email and password-reset delivery
+|   |-- functions.php                         JWT/auth helpers, GPA/grade helpers,
+|   |                                         response formatting, shared functions
+|   |-- logging.php                           Activity, grade, attendance,
+|   |                                         settings and approval log helpers
+|   |-- security.php                          Password hashing and security helpers
+|   `-- validation.php                        Server-side request/input validation
+|
+|-- migrations/                               Additional database schema changes
+|   |-- add_password_reset_codes.sql           Password reset-code schema change
+|   |-- add_student_progress_tracking.sql      Targets, metrics, history, alerts,
+|   |                                         interventions and comment tables
+|   `-- create_activity_logs.sql               Audit and change-history tables
+|
+|-- public/                                   PHP web portal (HTML/CSS/JS)
+|   |-- includes/
+|   |   |-- auth_check.php                     Shared web login/role guard
+|   |   |-- header.php                         Shared page header/HTML setup
+|   |   |-- navbar.php                         Role-aware navigation and menus
+|   |   `-- footer.php                         Shared page footer
+|   |-- assets/
+|   |   |-- css/                               Web stylesheets
+|   |   |-- images/                            Web graphics
+|   |   `-- js/                                Shared browser-side scripts
+|   |-- admin.php                              Administrator dashboard and charts
+|   |-- dashboard.php                          Student/instructor dashboard
+|   |-- parent-dashboard.php                   Parent and child overview
+|   |-- attendance.php                         Attendance records and QR workflow
+|   |-- grades.php                             Grade viewing and management
+|   |-- assignments.php                        Assignment interface
+|   |-- activities.php                         Activity/event interface
+|   |-- approvals.php                          Account/enrollment approval workflow
+|   |-- manage-users.php                       User administration
+|   |-- students.php                           Student/enrollment management
+|   |-- classes.php                            Class administration
+|   |-- subjects.php                           Subject administration
+|   |-- modules.php                            Module administration
+|   |-- reports.php                            Academic/report management
+|   |-- settings.php                            Administrator settings
+|   |-- notifications.php                      Notification interface
+|   |-- profile.php                            User profile interface
+|   |-- login.php                              Web login form and client handling
+|   |-- register.php                           Web registration
+|   |-- forgot-password.php                    Password reset request
+|   |-- reset-password.php                     Password reset completion
+|   |-- change-password.php                    Authenticated password change
+|   |-- logout.php                             Web session logout
+|   |-- index.php                              Public web landing page
+|   |-- about.php, contact.php, faq.php        Public information pages
+|   `-- terms.php, privacy.php                 Legal/information pages
+|
+|-- mobile/                                   Expo React Native / TypeScript app
+|   |-- App.tsx                                Root providers and app setup
+|   |-- app.json                               Expo/native app configuration
+|   |-- package.json                           App dependencies and npm commands
+|   |-- tsconfig.json                          TypeScript compiler configuration
+|   |-- .env                                   Local mobile API settings; keep private
+|   |-- assets/                                App icons, fonts and images
+|   `-- src/
+|       |-- components/                        Reusable inputs, cards, navigation,
+|       |                                         lists, loading and modal UI
+|       |-- constants/
+|       |   |-- config.ts                       API URL/device host configuration
+|       |   |-- colors.ts                       Shared color palette
+|       |   |-- routes.ts                       Shared route identifiers
+|       |   `-- themes.ts                       Theme configuration
+|       |-- context/
+|       |   |-- AuthContext.tsx                 Login, current user/token, logout
+|       |   |-- AppContext.tsx                  Shared application state
+|       |   `-- NotificationContext.tsx          Notification state
+|       |-- hooks/                              useAuth/useApp/data hooks
+|       |-- navigation/
+|       |   |-- AppNavigator.tsx                Chooses the authenticated role flow
+|       |   |-- AuthStack.tsx                   Login/register/password reset routes
+|       |   |-- AdminTabs.tsx                   Admin tabs and More drawer
+|       |   |-- InstructorTabs.tsx              Instructor tabs, classes and More
+|       |   |-- ParentTabs.tsx                  Parent dashboard/children/profile
+|       |   |-- StudentTabs.tsx                 Student learning/progress tabs
+|       |   `-- types.ts                        Navigation TypeScript declarations
+|       |-- screens/
+|       |   |-- admin/                          Admin screens and reusable forms:
+|       |   |   |-- AdminDashboardScreen.tsx     Admin totals and charts
+|       |   |   |-- ManageUsersScreen.tsx         User management
+|       |   |   |-- AddUserModal.tsx              Create-user form
+|       |   |   |-- EditUserModal.tsx             Edit-user form
+|       |   |   |-- StudentsScreen.tsx            Student listing/management
+|       |   |   |-- ApprovalsScreen.tsx           Account/enrollment review
+|       |   |   |-- ClassesScreen.tsx              Class management
+|       |   |   |-- AddClassModal.tsx              Class form
+|       |   |   |-- SubjectsScreen.tsx             Subject management
+|       |   |   |-- AddSubjectModal.tsx             Subject form
+|       |   |   |-- ModulesScreen.tsx              Module management
+|       |   |   |-- TeacherAssignScreen.tsx         Assign instructors
+|       |   |   |-- BulkEnrollScreen.tsx            Enroll students in bulk
+|       |   |   |-- ActivitiesScreen.tsx            Admin activity management
+|       |   |   |-- AdminAssignmentsScreen.tsx      Admin assignment management
+|       |   |   |-- AdminReportsScreen.tsx          Report generation/history
+|       |   |   |-- ReportsScreen.tsx               Alternate report screen
+|       |   |   |-- ReportDetailScreen.tsx          Report details
+|       |   |   |-- AdminSettingsScreen.tsx         Admin settings
+|       |   |   |-- SettingsScreen.tsx              Settings screen
+|       |   |   `-- ActivityLogsScreen.tsx          Activity log viewer
+|       |   |-- instructor/                      Instructor teaching screens:
+|       |   |   |-- InstructorDashboardScreen.tsx   Cohort and follow-up overview
+|       |   |   |-- MyClassesScreen.tsx              Assigned classes
+|       |   |   |-- StudentRosterScreen.tsx          Class/student roster
+|       |   |   |-- InstructorAttendanceScreen.tsx   Mark student attendance
+|       |   |   |-- EnterGradesScreen.tsx             Enter student grades
+|       |   |   |-- InstructorAssignmentsScreen.tsx  Assignment tools
+|       |   |   `-- GenerateQRScreen.tsx              Session QR generation
+|       |   |-- parent/
+|       |   |   |-- ParentDashboardScreen.tsx        Linked-child overview
+|       |   |   `-- ParentChildDetailsScreen.tsx     Selected child details
+|       |   |-- student/
+|       |   |   |-- DashboardScreen.tsx               Student progress overview
+|       |   |   |-- AttendanceScreen.tsx              Records and QR check-in/out
+|       |   |   |-- GradesScreen.tsx                  Published grades and GPA
+|       |   |   |-- GradeDetailScreen.tsx             Grade detail
+|       |   |   |-- AssignmentsScreen.tsx              Assignment list
+|       |   |   |-- AssignmentDetailScreen.tsx         Assignment details/submission
+|       |   |   |-- ActivitiesScreen.tsx               Activity list
+|       |   |   |-- ReportsScreen.tsx                  Student report list
+|       |   |   |-- ReportDetailScreen.tsx              Report details
+|       |   |   `-- ProfileScreen.tsx                   User profile
+|       |   |-- auth/                             Authentication screens:
+|       |   |   |-- LandingScreen.tsx                 Public welcome screen
+|       |   |   |-- LoginScreen.tsx                   Login form
+|       |   |   |-- RegisterScreen.tsx                Registration form
+|       |   |   |-- ForgotPasswordScreen.tsx           Request password reset
+|       |   |   |-- ResetPasswordScreen.tsx            Complete password reset
+|       |   |   `-- ChangePasswordScreen.tsx           Change signed-in password
+|       |   `-- shared/                           Shared account/help screens:
+|       |       |-- EditProfileScreen.tsx              Edit user details
+|       |       |-- NotificationsScreen.tsx            Read/manage notifications
+|       |       |-- AboutScreen.tsx                    About page
+|       |       |-- ContactScreen.tsx                  Contact page
+|       |       |-- FAQScreen.tsx                      Frequently asked questions
+|       |       |-- TermsScreen.tsx                    Terms of use
+|       |       `-- PrivacyScreen.tsx                  Privacy information
+|       |-- services/
+|       |   |-- api.ts                           Axios API calls and Bearer token
+|       |   |-- authService.ts                   Authentication-related service
+|       |   |-- attendanceService.ts              Attendance service operations
+|       |   |-- gradeService.ts                   Grade service operations
+|       |   |-- reportService.ts                  Report service operations
+|       |   |-- studentService.ts                 Student-related service operations
+|       |   |-- moduleService.ts                  Module service operations
+|       |   |-- settingsService.ts                Settings service operations
+|       |   |-- offlineCache.ts                   Local cache helper
+|       |   `-- pushNotificationService.ts        Push notification helper
+|       |-- types/                               Typed API/user/grade/data models
+|       `-- utils/
+|           |-- storage.ts                        Platform-aware token/user storage
+|           |-- validators.ts                     Client-side validation
+|           |-- errors.ts                         Error utilities
+|           |-- formatters.ts                     Display formatting
+|           `-- helpers.ts                        General-purpose helpers
+|
+|-- uploads/                                    Runtime user-uploaded files
+|-- logs/                                       Runtime application logs
+|-- .htaccess                                   Apache access/configuration rules
+|-- student_progress_tracker (4).sql            Base database schema and seed dump
+|-- structure                                  This annotated directory reference
+|-- PRESENTATION_GUIDE.md                       Project, code and viva preparation
+|-- PROJECT_SETUP_GUIDE.md                      Setup/development instructions
+|-- DEVELOPMENT_FUNDAMENTALS.md                 Development notes/reference
+|-- ACTIVITY_LOGGING_GUIDE.md                   Logging-system guidance
+|-- CONFIGURATION_TEMPLATES.md                  Configuration examples
+|-- package.json / package-lock.json             Root-level Node metadata/lockfile
+`-- other *.md files                            Supporting progress, setup and
+                                                activity-logging documentation
+
+Generated node_modules/ and Expo cache directories are not source code. Large
+training-course material folders in the workspace are not application folders.
+
+
+WHERE TO FIND THE MAIN IMPLEMENTATION
+=====================================
+
+Database connection:
+  config/database.php
+
+CRUD and API action routing:
+  api/apis.php
+
+Core backend helper functions:
+  config/functions.php
+
+Authentication/security:
+  config/security.php
+  config/functions.php
+
+Server-side validation:
+  config/validation.php
+
+Web page forms and rendering:
+  public/*.php
+  Shared layout: public/includes/
+  Browser behavior: public/assets/js/ and page-local scripts
+
+Mobile forms and screens:
+  mobile/src/screens/
+  Reusable UI: mobile/src/components/
+
+Mobile API networking and token header:
+  mobile/src/services/api.ts
+
+Role-based mobile navigation:
+  mobile/src/navigation/
+
+Base database schema/data:
+  student_progress_tracker (4).sql
+
+Progress and audit schema changes:
+  migrations/add_student_progress_tracking.sql
+  migrations/create_activity_logs.sql
+
+Important current-state note:
+  Attendance and published grades are the main recorded progress inputs.
+  Progress dashboards read those measures and some saved targets/alerts/
+  interventions/comments. The complete lifecycle for managing targets,
+  calculating/persisting snapshots, generating/resolving alerts, and recording
+  intervention outcomes is not yet implemented end-to-end. Logging helpers and
+  query APIs exist, but logging is not wired to every action.
