@@ -8,7 +8,7 @@
 /logs/
 /migrations/logs/
 /uploads/
-/student_progress_tracker*.sql
+**/student_progress_tracker*.sql
 
 # Dependencies and generated output
 /node_modules/
