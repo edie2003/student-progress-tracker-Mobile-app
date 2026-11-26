@@ -40,7 +40,7 @@ student-progress-tracker/
 |   |-- src/services/       API service functions
 |   |-- src/types/          TypeScript data types
 |   `-- src/utils/          Shared mobile utilities
-`-- student_progress_tracker.sql
+`-- database/schema.sql
     Database tables and initial data
 ```
 

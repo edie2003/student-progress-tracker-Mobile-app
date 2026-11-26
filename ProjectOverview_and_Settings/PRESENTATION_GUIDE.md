@@ -130,7 +130,7 @@ student-progress-tracker/
 │   └── profile.php              Profile management
 ├── uploads/                     User-uploaded files (runtime data)
 ├── logs/                        Runtime logs (do not commit private data)
-├── student_progress_tracker (4).sql
+├── database/schema.sql
 │                               Database schema and sample/seed data dump
 └── structure                    Annotated project directory map
 ```
@@ -147,7 +147,7 @@ student-progress-tracker/
 | SQL protection utilities | `config/security.php` | Password hashing/verification, validation and escaping utilities. Use prepared SQL for injection protection. |
 | Progress summary | `api/apis.php` actions `dashboard` and `progress-overview` | Retrieves role-scoped academic data and derives summaries. |
 | Audit infrastructure | `config/logging.php`, `api/activity_logs.php` | Defines log writes and reads; explain the incomplete coverage honestly. |
-| Core schema | `student_progress_tracker (4).sql` | Initial database tables, relationships, indexes, and demo data. |
+| Core schema | `database/schema.sql` | Database tables, relationships, and indexes (the checked-in schema does not include demo users). |
 | Progress schema | `migrations/add_student_progress_tracking.sql` | Targets, snapshots, history, interventions, comments, and alerts tables. |
 | Audit schema | `migrations/create_activity_logs.sql` | Activity and change-history tables. |
 | Web dashboard | `public/admin.php`, `public/dashboard.php`, `public/parent-dashboard.php` | Web screen markup plus JavaScript requests/rendering. |

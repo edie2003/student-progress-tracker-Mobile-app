@@ -72,20 +72,13 @@ cd C:\xampp\htdocs\student-progress-tracker\mobile
 # 4. Install packages
 npm install
 
-# 5. Install Expo CLI globally (one time)
-npm install -g expo-cli
+# 5. Copy mobile/.env.example to mobile/.env and set:
+# EXPO_PUBLIC_API_URL=http://<YOUR_COMPUTER_IP>/student-progress-tracker/api/apis.php
 
-# 6. Create .env file
-EXPO_PUBLIC_API_URL=http://192.168.120.166/student-progress-tracker/api/apis.php
-EXPO_PUBLIC_APP_NAME=Student Progress Tracker
-EXPO_PUBLIC_DEBUG=true
-
-# 7. Run app
+# 6. Run app using the local Expo CLI
 npm start
-# or
-expo start --clear --lan
 
-# 8. Scan QR with Expo Go on phone
+# 7. Scan QR with Expo Go on phone
 ```
 
 ## Database Setup
@@ -94,28 +87,19 @@ expo start --clear --lan
 # 1. Start XAMPP (Apache + MySQL)
 # 2. Go to http://localhost/phpmyadmin
 # 3. Create database: student_progress_tracker
-# 4. Import: student_progress_tracker.sql
-# 5. Register an account, or use the Forgot Password link
+# 4. Import ../database/schema.sql from the project root (schema only; no demo users)
+# 5. Register or provision an account for the local database
 ```
 
 ## Key Configuration Files
 
 | File | Purpose |
 |------|---------|
-| `mobile/.env` | API URL for phone |
+| `mobile/.env.example` | Template for local mobile API settings |
 | `mobile/src/constants/config.ts` | Fallback API URL |
 | `config/config.php` | CORS & JWT config |
 | `config/database.php` | MySQL connection |
 | `api/apis.php` | Backend endpoint |
-
-## Demo Credentials
-
-| Role | Email | Password |
-|------|-------|----------|
-| Admin | admin@vocschool.ac.ug | admin123 |
-| Teacher | okello@vocschool.ac.ug | teacher123 |
-| Student | margret@vocschool.ac.ug | student123 |
-| Parent | nakato@vocschool.ac.ug | parent123 |
 
 ## Verification
 
@@ -136,7 +120,7 @@ http://localhost/student-progress-tracker/public/index.php
 http://192.168.X.X/student-progress-tracker/api/apis.php?action=login
 
 # Start Expo
-expo start --lan
+npx expo start --lan
 ```
 
 ## Ports Used
@@ -159,7 +143,7 @@ rm -r node_modules package-lock.json
 npm install
 
 # Clear Expo cache
-expo start --clear
+npx expo start --clear
 
 # Check all requirements
 C:\xampp\php\php.exe -v

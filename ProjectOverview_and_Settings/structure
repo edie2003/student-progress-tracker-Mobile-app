@@ -1,0 +1,61 @@
+STUDENT PROGRESS TRACKER - PROJECT STRUCTURE
+============================================
+
+This map describes the application files and the current repository layout.
+Dependencies, editor settings, runtime files, and downloaded training material
+are excluded from version control.
+
+student-progress-tracker/
+|
+|-- README.md                            GitHub project overview and setup
+|-- Student_Progress_Tracker_Final_Report.docx
+|                                       Final project progress report
+|-- student_tracker_usecase_diagram.png  Application use-case diagram
+|-- index.php                            Root entry point
+|-- .gitignore                           Excluded local/generated files
+|
+|-- api/
+|   |-- apis.php                         Main JSON API and application actions
+|   `-- activity_logs.php                Activity log API
+|
+|-- config/
+|   |-- config.php                       App settings, JWT, CORS, and paths
+|   |-- database.php                     PDO database connection
+|   |-- email.php                        Local email configuration
+|   |-- functions.php                    Shared API and academic helpers
+|   |-- logging.php                      Activity and audit log helpers
+|   |-- security.php                     Authentication/security helpers
+|   `-- validation.php                   Server-side input validation
+|
+|-- database/
+|   `-- schema.sql                       Schema-only database definition
+|
+|-- migrations/                          Additional database schema updates
+|
+|-- public/                              PHP web portal and browser assets
+|   |-- includes/                        Shared page layout and access checks
+|   `-- assets/                          CSS, JavaScript, and web images
+|
+|-- mobile/                              Expo React Native application
+|   |-- App.tsx                          Application providers and navigation
+|   |-- app.json                         Expo app configuration
+|   |-- package.json                     Mobile dependencies and scripts
+|   `-- src/
+|       |-- components/                  Reusable interface components
+|       |-- context/                     Shared app/auth/notification state
+|       |-- navigation/                  Role-specific navigation flows
+|       |-- screens/                     Auth, admin, instructor, parent,
+|       |                                  student, and shared screens
+|       |-- services/                    API and application services
+|       |-- types/                       TypeScript data models
+|       `-- utils/                       Storage, formatting, and validation
+|
+`-- ProjectOverview_and_Settings/         Project documentation and guidance
+    |-- README.md                         Documentation index
+    |-- PROJECT_SETUP_GUIDE.md            Development and setup guide
+    |-- PRESENTATION_GUIDE.md             Project and presentation guide
+    |-- DEVELOPMENT_FUNDAMENTALS.md        Technology fundamentals
+    `-- activity logging and Expo guides  Supporting implementation references
+
+The local database dump, editor configuration, dependencies, uploads, logs,
+and generated native build directories are not included in the repository.

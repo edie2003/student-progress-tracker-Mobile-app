@@ -1,49 +1,39 @@
 # Student Progress Tracker
 
-Student Name:KAWUMA EDWARD
-Reg.No: 24/U/0045/GCS
-studentNumber:2401000045
-Course Unit: MOBILE APP DEVELOPMENT
+- **Student:** KAWUMA EDWARD
+- **Registration number:** 24/U/0045/GCS
+- **Student number:** 2401000045
+- **Course unit:** Mobile App Development
 
 A web and mobile academic-management system for tracking student progress. Administrators, instructors, students, and parents use role-specific views to manage or review academic information.
 
 ## Features
 
-- Role-based authentication and account approval.
-- Student, instructor, parent, class, subject, and enrollment management.
+- Role-based authentication, account approval, and user management.
+- Class, subject, student, instructor, parent, and enrollment management.
 - Grade and attendance tracking, including QR-based attendance.
-- Assignments, activities, academic modules, and student reports.
+- Assignments, activities, modules, and student reports.
 - Parent access to linked students' grades and attendance.
 - Notifications, account settings, and activity/audit logs.
-- PHP web portal and Expo React Native mobile application using a shared API and MySQL database.
+- PHP web portal and Expo React Native mobile application connected to a shared MySQL database and API.
 
-## Technology
+## Technologies
 
-- **Web and API:** PHP
-- **Mobile:** React Native, Expo, TypeScript
-- **Database:** MySQL
-- **Database access:** PDO prepared statements
+- PHP web application and JSON API
+- MySQL with PDO prepared statements
+- React Native, Expo, and TypeScript mobile application
 
-## Local Setup
+## Project Resources
 
-1. Install XAMPP, Node.js, and npm.
-2. Place the project folder in XAMPP's `htdocs` directory and start Apache and MySQL.
-3. Create a local MySQL database and import `database/schema.sql` into it.
-4. Configure the local database connection and application URL in `config/database.php` and `config/config.php`. Set a unique JWT secret and use your local API address.
-5. From `mobile/`, run `npm install`, configure `EXPO_PUBLIC_API_URL` for your computer, then run `npm start`.
+- [Project overview and supporting guides](ProjectOverview_and_Settings/README.md)
+- [Project setup guide](ProjectOverview_and_Settings/PROJECT_SETUP_GUIDE.md)
+- [Mobile deployment guide](mobile/DEPLOYMENT_GUIDE.md)
+- [Presentation guide](ProjectOverview_and_Settings/PRESENTATION_GUIDE.md)
+- [Final progress report](Student_Progress_Tracker_Final_Report.docx)
+- [Use-case diagram](student_tracker_usecase_diagram.png)
 
-The mobile app and PHP API must point to the same running backend. Do not use the development configuration as-is for a public deployment; set production secrets and deployment-specific values first. Local email configuration, uploads, logs, dependencies, and generated native build files are intentionally excluded from version control.
+## Local Development
 
-## Project Layout
+Install XAMPP, Node.js, and npm. Start Apache and MySQL, import `database/schema.sql` into your local MySQL database, and configure the local database and application URL in `config/database.php` and `config/config.php`. From `mobile/`, run `npm install`, configure the API URL for your development computer, and run `npm start`.
 
-- `api/` - PHP JSON API endpoints.
-- `config/` - Database, authentication, validation, and shared backend helpers.
-- `database/` and `migrations/` - Database schema and schema updates.
-- `public/` - PHP web application and its assets.
-- `mobile/` - Expo React Native application.
-
-## Use-Case Diagram
-
-![Student Progress Tracker use-case diagram](student_tracker_usecase_diagram.png)
-
-See `PROJECT_SETUP_GUIDE.md` and `mobile/DEPLOYMENT_GUIDE.md` for additional setup guidance.
+Do not use development secrets or local settings for a public deployment. Local credentials, uploads, logs, dependencies, generated native build files, and downloaded course material are excluded from version control.
