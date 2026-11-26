@@ -1,4 +1,4 @@
-# Student Progress Tracker
+# Student Progress Tracker(**Both php website and React mobile app**)
 
  - **Student Name:** KAWUMA EDWARD
  - **Registration number:** 24/U/0045/GCS
