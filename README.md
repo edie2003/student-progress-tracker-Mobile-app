@@ -30,7 +30,7 @@ A web and mobile academic-management system for tracking student progress. Admin
 - [Mobile deployment guide](mobile/DEPLOYMENT_GUIDE.md)
 - [Presentation guide](ProjectOverview_and_Settings/PRESENTATION_GUIDE.md)
 - [Final progress report](Student_Progress_Tracker_Final_Report.docx)
-- [Use-case diagram](student_tracker_usecase_diagram.png)
+- [Use-case diagram](student_tracker_usecase_diagram.jpg)
 
 ## Local Development
 

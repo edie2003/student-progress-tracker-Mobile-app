@@ -44,6 +44,6 @@ The mobile app and PHP API must point to the same running backend. Do not use th
 
 ## Use-Case Diagram
 
-![Student Progress Tracker use-case diagram](../student_tracker_usecase_diagram.png)
+![Student Progress Tracker use-case diagram](../student_tracker_usecase_diagram.jpg)
 
 See [PROJECT_SETUP_GUIDE.md](PROJECT_SETUP_GUIDE.md) and [the mobile deployment guide](../mobile/DEPLOYMENT_GUIDE.md) for additional setup guidance.
