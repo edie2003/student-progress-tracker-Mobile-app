@@ -1,9 +1,9 @@
 # Student Progress Tracker
 
-- **Student:** KAWUMA EDWARD
-- **Registration number:** 24/U/0045/GCS
-- **Student number:** 2401000045
-- **Course unit:** Mobile App Development
+ **Student:** KAWUMA EDWARD
+ **Registration number:** 24/U/0045/GCS
+ **Student number:** 2401000045
+ **Course unit:** Mobile App Development
 
 A web and mobile academic-management system for tracking student progress. Administrators, instructors, students, and parents use role-specific views to manage or review academic information.
 
