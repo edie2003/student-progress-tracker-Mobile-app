@@ -1,7 +1,4 @@
 <?php
-// public/students.php - DYNAMIC STUDENT MANAGEMENT
-
-
 session_start();
 
 if (!isset($_SESSION['user_id'])) {

@@ -1,7 +1,4 @@
 <?php
-// public/reports.php - DYNAMIC REPORTS MANAGEMENT
-
-
 session_start();
 
 if (!isset($_SESSION['user_id'])) {

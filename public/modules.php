@@ -1,7 +1,4 @@
 <?php
-// public/modules.php - DYNAMIC MODULES MANAGEMENT (Grouped by Subject)
-
-
 session_start();
 
 if (!isset($_SESSION['user_id'])) {

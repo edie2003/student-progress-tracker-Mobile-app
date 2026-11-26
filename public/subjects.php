@@ -1,7 +1,4 @@
 <?php
-// public/subjects.php - SUBJECTS MANAGEMENT
-
-
 session_start();
 
 if (!isset($_SESSION['user_id'])) {

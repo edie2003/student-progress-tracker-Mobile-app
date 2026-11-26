@@ -1,7 +1,4 @@
 <?php
-// public/parent-dashboard.php - DYNAMIC PARENT DASHBOARD
-
-
 session_start();
 
 if (!isset($_SESSION['user_id'])) {

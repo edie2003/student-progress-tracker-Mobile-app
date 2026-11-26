@@ -1,7 +1,4 @@
 <?php
-// public/settings.php - DYNAMIC SYSTEM SETTINGS
-
-
 session_start();
 
 if (!isset($_SESSION['user_id'])) {

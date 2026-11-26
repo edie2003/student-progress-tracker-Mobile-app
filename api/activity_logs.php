@@ -1,6 +1,4 @@
 <?php
-// api/activity_logs.php - ACTIVITY LOGGING ENDPOINTS
-
 // Provides API endpoints to retrieve and manage activity logs
 
 

@@ -1,7 +1,4 @@
 <?php
-// public/attendance.php - DYNAMIC ATTENDANCE + QR SYSTEM
-
-
 session_start();
 
 if (!isset($_SESSION['user_id'])) {

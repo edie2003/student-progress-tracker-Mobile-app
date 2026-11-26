@@ -1,5 +1,4 @@
 <?php
-// public/terms.php - TERMS OF SERVICE
 
 session_start();
 $isLoggedIn = isset($_SESSION['user_id']);

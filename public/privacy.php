@@ -1,5 +1,4 @@
 <?php
-// public/privacy.php - PRIVACY POLICY
 
 session_start();
 $isLoggedIn = isset($_SESSION['user_id']);

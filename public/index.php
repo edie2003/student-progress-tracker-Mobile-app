@@ -1,5 +1,4 @@
 <?php
-// public/index.php - Landing Page
 session_start();
 
 require_once __DIR__ . '/../config/config.php';

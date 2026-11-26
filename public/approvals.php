@@ -1,7 +1,4 @@
 <?php
-// public/approvals.php - PENDING APPROVALS MANAGEMENT
-
-
 session_start();
 
 if (!isset($_SESSION['user_id'])) {

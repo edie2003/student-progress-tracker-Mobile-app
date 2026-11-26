@@ -1,8 +1,5 @@
 <?php
 
-// STUDENT PROGRESS TRACKER - INPUT VALIDATION RULES
-
-
 /**
  * Check if fields are present and not empty
  */

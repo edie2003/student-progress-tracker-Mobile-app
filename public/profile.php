@@ -1,7 +1,4 @@
 <?php
-// public/profile.php - DYNAMIC USER PROFILE
-
-
 session_start();
 
 if (!isset($_SESSION['user_id'])) {

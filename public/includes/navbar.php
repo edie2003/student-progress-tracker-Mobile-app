@@ -1,7 +1,4 @@
 <?php
-// public/includes/navbar.php - MODERN NAVBAR WITH BACK BUTTON & NEW LINKS
-
-
 if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }

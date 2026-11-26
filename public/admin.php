@@ -1,7 +1,4 @@
 <?php
-// public/admin.php - DYNAMIC ADMIN DASHBOARD
-
-
 session_start();
 
 if (!isset($_SESSION['user_id'])) {

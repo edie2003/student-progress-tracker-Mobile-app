@@ -1,7 +1,4 @@
 <?php
-// public/notifications.php - DYNAMIC NOTIFICATIONS CENTER
-
-
 session_start();
 
 if (!isset($_SESSION['user_id'])) {

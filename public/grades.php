@@ -1,7 +1,4 @@
 <?php
-// public/grades.php - DYNAMIC GRADES MANAGEMENT
-
-
 session_start();
 
 if (!isset($_SESSION['user_id'])) {

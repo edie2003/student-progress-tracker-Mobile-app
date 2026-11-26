@@ -11,9 +11,6 @@ student-progress-tracker/
 |-- .vscode/                                   Editor/workspace configuration
 |-- .htaccess                                  Apache access/configuration rules
 |-- index.php                                  Root entry/redirect page
-|-- gen_hashes.php                             Demo hash script; contains test
-|                                              credentials; not for production
-|
 |-- api/                                      Shared backend endpoints
 |   |-- apis.php                              Main JSON API router:
 |   |                                         auth, dashboards, CRUD, grades,

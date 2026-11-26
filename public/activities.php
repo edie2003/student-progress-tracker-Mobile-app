@@ -1,7 +1,4 @@
 <?php
-// public/activities.php - ACTIVITIES MANAGEMENT
-
-
 session_start();
 
 if (!isset($_SESSION['user_id'])) {

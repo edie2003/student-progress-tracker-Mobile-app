@@ -1,8 +1,5 @@
 <?php
 
-// ACTIVITY LOGGING HELPER FUNCTIONS
-
-
 /**
  * Log an activity to the activity_logs table
  * 

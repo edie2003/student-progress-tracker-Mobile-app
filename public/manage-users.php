@@ -1,7 +1,4 @@
 <?php
-// public/manage-users.php - UNIFIED USER MANAGEMENT
-
-
 session_start();
 
 if (!isset($_SESSION['user_id'])) {
